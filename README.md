@@ -122,4 +122,4 @@ Developed at **Amrita Vishwa Vidyapeetham** *(Deemed to be University under Sect
 
 ## 🏷️ Keywords
 
-`System Monitoring` • `Disk Analysis` • `Memory Paging` • `Thrashing Detection` • `Process Management` • `Rust` • `Large Language Models` • `Natural-Language Interface` • `Windows`
+`System Monitoring` • `Disk Analysis` • `Memory Paging` • `Thrashing Detection` • `Process Management` • `Rust` • `Large Language Models` • `Natural-Language Interface` • `Windows.`
